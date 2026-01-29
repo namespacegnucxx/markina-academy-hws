@@ -1,0 +1,53 @@
+{
+  "files": [
+    "log-examples.txt",
+    "log-damaged.txt"
+  ],
+  "totalRequestsCount": 55,
+  "responseSizeInBytes": {
+    "average": 548.8,
+    "max": 3316.0,
+    "p95": 3316.0
+  },
+  "resources": [
+    {
+      "resource": "/downloads/product_1",
+      "totalRequestsCount": 35
+    },
+    {
+      "resource": "/downloads/product_2",
+      "totalRequestsCount": 20
+    }
+  ],
+  "responseCodes": [
+    {
+      "code": 404,
+      "totalResponsesCount": 13
+    },
+    {
+      "code": 200,
+      "totalResponsesCount": 14
+    },
+    {
+      "code": 304,
+      "totalResponsesCount": 28
+    }
+  ],
+  "requestsPerDate": [
+    {
+      "date": "2015-06-04",
+      "weekday": "Thursday",
+      "totalRequestsCount": 16,
+      "totalRequestsPercentage": 29.09
+    },
+    {
+      "date": "2015-05-17",
+      "weekday": "Sunday",
+      "totalRequestsCount": 39,
+      "totalRequestsPercentage": 70.91
+    }
+  ],
+  "uniqueProtocols": [
+    "HTTP/1.1"
+  ]
+}

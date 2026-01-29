@@ -1,0 +1,30 @@
+{
+  "files" : [ "log-mini.txt" ],
+  "totalRequestsCount" : 3,
+  "responseSizeInBytes" : {
+    "average" : 200.0,
+    "max" : 200.0,
+    "p95" : 200.0
+  },
+  "resources" : [ {
+    "resource" : "/a",
+    "totalRequestsCount" : 2
+  }, {
+    "resource" : "/b",
+    "totalRequestsCount" : 1
+  } ],
+  "responseCodes" : [ {
+    "code" : 200,
+    "totalResponsesCount" : 2
+  }, {
+    "code" : 404,
+    "totalResponsesCount" : 1
+  } ],
+  "requestsPerDate" : [ {
+    "date" : "1984-01-01",
+    "weekday" : "Sunday",
+    "totalRequestsCount" : 3,
+    "totalRequestsPercentage" : 100.0
+  } ],
+  "uniqueProtocols" : [ "HTTP/1.1" ]
+}
